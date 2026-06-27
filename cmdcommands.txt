@@ -1,0 +1,6 @@
+PS C:\Users\Aryan> cd "C:\Users\Aryan\RailMadad-Complaint-Management\newly start final project\models"
+PS C:\Users\Aryan\RailMadad-Complaint-Management\newly start final project\models> python -m streamlit run "app1.py"
+
+PS C:\Users\Shubham Anil Chavan\OneDrive\Desktop\newly start final project> cd "C:\Users\Shubham Anil Chavan\OneDrive\Desktop\newly start final project\newly start final project\models"
+
+PS C:\Users\Shubham Anil Chavan\OneDrive\Desktop\newly start final project\newly start final project\models> python -m streamlit run app1.py

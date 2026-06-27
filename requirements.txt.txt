@@ -1,0 +1,15 @@
+streamlit
+pandas
+PyPDF2
+transformers
+torch
+torchvision
+sentencepiece
+plotly
+streamlit-option-menu
+openai
+Pillow
+scikit-learn
+joblib
+opencv-python
+numpy
